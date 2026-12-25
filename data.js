@@ -23,7 +23,7 @@ window.PORTFOLIO_DATA = {
       "AI & ML Engineer",
       "Computer Vision Dev",
       "Full-Stack Builder",
-      "Hackathon Winner",
+      "Prompt Engineer",
       "ML Researcher",
     ],
     abilityStats: [
