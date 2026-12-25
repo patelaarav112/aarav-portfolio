@@ -1,0 +1,12 @@
+{
+  "name": "aarav-patel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio and interactive live project demos for Aarav Patel",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
