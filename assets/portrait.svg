@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <defs>
+    <linearGradient id="suitGrad" x1="210" y1="220" x2="210" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a2727"/>
+      <stop offset="100%" stop-color="#121010"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="210" y1="75" x2="210" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ded9d4"/>
+      <stop offset="55%" stop-color="#c6bfba"/>
+      <stop offset="100%" stop-color="#9e9590"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="210" y1="230" x2="210" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5f2"/>
+      <stop offset="100%" stop-color="#dad4cf"/>
+    </linearGradient>
+    <pattern id="tieStripe" width="12" height="12" patternTransform="rotate(32)" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#201d1d"/>
+      <rect width="3" height="12" fill="#524a4a"/>
+    </pattern>
+  </defs>
+
+  <!-- Subtle editorial studio rim -->
+  <ellipse cx="210" cy="148" rx="95" ry="110" fill="rgba(26,24,24,0.06)"/>
+
+  <!-- Shoulders & Tailored Blazer -->
+  <path d="M48 520 C52 385 74 305 138 265 L172 246 L248 246 L282 265 C346 305 368 385 372 520 Z" fill="url(#suitGrad)"/>
+
+  <!-- Crisp White Shirt V-Opening -->
+  <path d="M172 246 L210 385 L248 246 Z" fill="url(#shirtGrad)"/>
+
+  <!-- Blazer Lapels -->
+  <path d="M172 246 L142 308 L168 326 L154 352 L210 438 L210 385 Z" fill="#1b1818" stroke="#3c3737" stroke-width="1.5"/>
+  <path d="M248 246 L278 308 L252 326 L266 352 L210 438 L210 385 Z" fill="#1b1818" stroke="#3c3737" stroke-width="1.5"/>
+
+  <!-- Tie -->
+  <path d="M198 256 L222 256 L217 278 L203 278 Z" fill="#181515"/>
+  <path d="M203 278 L217 278 L224 368 L210 392 L196 368 Z" fill="url(#tieStripe)"/>
+
+  <!-- Shirt Collar -->
+  <path d="M176 232 L202 266 L172 278 L164 246 Z" fill="#f3f0ec" stroke="#c8c1bc" stroke-width="1"/>
+  <path d="M244 232 L218 266 L248 278 L256 246 Z" fill="#ebe7e2" stroke="#c8c1bc" stroke-width="1"/>
+
+  <!-- Neck -->
+  <path d="M180 198 L240 198 L244 252 Q210 268 176 252 Z" fill="#b4aca6"/>
+  <path d="M182 200 Q210 225 238 200 L238 220 Q210 238 182 220 Z" fill="rgba(26,24,24,0.22)"/>
+
+  <!-- Ears -->
+  <ellipse cx="144" cy="148" rx="11" ry="20" fill="#b8b0aa"/>
+  <ellipse cx="276" cy="148" rx="11" ry="20" fill="#a8a09a"/>
+
+  <!-- Face Silhouette -->
+  <path d="M148 112 C148 64 272 64 272 112 C272 168 252 214 210 222 C168 214 148 168 148 112 Z" fill="url(#skinGrad)"/>
+
+  <!-- Subtle facial structure -->
+  <path d="M168 128 Q182 122 195 127" stroke="#363131" stroke-width="4" stroke-linecap="round"/>
+  <path d="M225 127 Q238 122 252 128" stroke="#363131" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="182" cy="142" rx="7.5" ry="4.5" fill="#2a2626"/>
+  <ellipse cx="238" cy="142" rx="7.5" ry="4.5" fill="#2a2626"/>
+  <circle cx="184" cy="141" r="1.5" fill="#f2efec"/>
+  <circle cx="240" cy="141" r="1.5" fill="#f2efec"/>
+  <path d="M210 140 L206 168 Q210 172 215 168" stroke="#857b75" stroke-width="2" stroke-linecap="round"/>
+  <path d="M192 186 Q210 195 228 186" stroke="#5e5450" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Curly / Textured Dark Hair -->
+  <path d="M144 128 C134 94 146 56 174 44 C196 32 232 34 256 50 C278 66 284 98 275 128 C268 102 256 88 238 86 C224 94 202 96 184 86 C164 88 152 102 144 128 Z" fill="#1b1818"/>
+  <circle cx="162" cy="70" r="16" fill="#181515"/>
+  <circle cx="186" cy="54" r="18" fill="#1b1818"/>
+  <circle cx="215" cy="50" r="19" fill="#161414"/>
+  <circle cx="244" cy="58" r="17" fill="#1b1818"/>
+  <circle cx="264" cy="80" r="15" fill="#181515"/>
+  <circle cx="152" cy="92" r="14" fill="#1f1c1c"/>
+
+  <!-- Blazer Pocket & Subtle Buttons -->
+  <path d="M268 345 L312 340 L312 348 L268 353 Z" fill="#e8e4e0" opacity="0.75"/>
+  <circle cx="210" cy="462" r="5.5" fill="#2e2a2a" stroke="#454040" stroke-width="1"/>
+  <circle cx="210" cy="496" r="5.5" fill="#2e2a2a" stroke="#454040" stroke-width="1"/>
+</svg>

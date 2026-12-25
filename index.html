@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Patel — AI &amp; ML Engineer, Computer Vision &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Aarav Patel — AI & ML Undergraduate, Computer Vision Developer, Full-Stack Builder, and Hackathon Winner from Gandhinagar, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,700;1,400&family=Onest:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231A1818'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23E8E4E0' font-family='Georgia,serif' font-size='28' font-weight='700'%3EAP%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ PRELOADER CURTAIN ============ -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="ld__bg"></div>
+    <div id="loaderPills" class="ld__pills"></div>
+    <div class="ld__hud">
+      <div class="ld__top">
+        <span><b>Aarav Patel</b> · Portfolio</span>
+        <span>Click anywhere to skip</span>
+      </div>
+      <div class="ld__bot">
+        <div class="ld__num">
+          <small>OPENING UP THE WORK</small>
+          <span id="loaderPct">00</span>
+        </div>
+        <div class="ld__bar"><i id="loaderBar"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FIXED HEADER ============ -->
+  <header id="header" class="hdr" role="banner">
+    <div class="shell hdr__in">
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__link active" data-nav="home">Home</button>
+        <button class="nav__link" data-room="ai-ml">AI &amp; ML</button>
+        <button class="nav__link" data-room="computer-vision">Computer Vision</button>
+        <button class="nav__link" data-room="full-stack">Full-Stack</button>
+        <button class="nav__link" data-room="hackathons-iot">Hackathons &amp; IoT</button>
+        <button class="nav__link" data-nav="about">My story</button>
+        <button class="nav__link" data-open-contact>Contact</button>
+      </nav>
+
+      <div class="hdr__right">
+        <div class="time-pill" aria-label="Local time">
+          <span>Local time</span>
+          <strong id="hdrTime">--:--</strong>
+          <span class="time-pill__sep">·</span>
+          <span class="time-pill__date" id="hdrDate">---</span>
+        </div>
+        <button id="menuBtn" class="menu-btn" aria-haspopup="dialog" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ PULL-CORD DARK MODE SWITCH ============ -->
+  <button
+    id="pullCord"
+    class="cord"
+    type="button"
+    tabindex="0"
+    role="switch"
+    aria-checked="false"
+    aria-label="Dark mode (pull the cord)"
+    title="Pull to toggle dark mode"
+  >
+    <span class="cord__rope"></span>
+    <span class="cord__knob"></span>
+  </button>
+
+  <!-- ============ MOBILE MENU DRAWER ============ -->
+  <div id="mobileMenu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-menu__top">
+      <div class="mobile-menu__brand">✦ Aarav</div>
+      <button id="mobileMenuClose" class="mobile-menu__close">× CLOSE</button>
+    </div>
+    <div class="mobile-menu__links">
+      <button class="mobile-menu__item" data-nav="home"><span>01</span> Home</button>
+      <button class="mobile-menu__item" data-room="ai-ml"><span>02</span> AI &amp; ML</button>
+      <button class="mobile-menu__item" data-room="computer-vision"><span>03</span> Computer Vision</button>
+      <button class="mobile-menu__item" data-room="full-stack"><span>04</span> Full-Stack</button>
+      <button class="mobile-menu__item" data-room="hackathons-iot"><span>05</span> Hackathons &amp; IoT</button>
+      <button class="mobile-menu__item" data-nav="about"><span>06</span> My story</button>
+      <button class="mobile-menu__item" data-open-contact><span>07</span> Contact</button>
+    </div>
+    <div class="mobile-menu__foot">
+      <div>LOCAL TIME — <span id="mobileTime">--:--</span></div>
+      <button class="mobile-menu__hire" data-open-contact>HIRE ME →</button>
+    </div>
+  </div>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main id="main">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="shell hero__content">
+        <div class="hero__left">
+          <div class="eyebrow-dot" id="heroEyebrow">AI &amp; ML Undergraduate · Builder</div>
+          <h1 class="h1">
+            Hi, I'm Aarav.
+            <span class="h1__muted">I am an</span>
+          </h1>
+
+          <!-- Spiral-Bound Flip Calendar -->
+          <div class="cal-wrap">
+            <div id="cal" class="cal" role="button" tabindex="0" aria-label="Role flip calendar, click to cycle role">
+              <div class="cal__back"></div>
+              <div class="cal__stack"></div>
+              <div id="calCard" class="cal__card">
+                <div class="cal__rings" aria-hidden="true">
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                  <span class="cal__ring"></span><span class="cal__ring"></span>
+                </div>
+                <span id="calRole" class="cal__role">AI &amp; ML Engineer</span>
+                <span id="calCount" class="cal__count">01 / 05</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ctas">
+            <button class="pill pill--dark" data-open-contact>
+              <span>Hire me</span>
+              <span class="pill__badge" aria-hidden="true">→</span>
+            </button>
+            <button class="pill pill--outline" data-nav="works">See my work</button>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="hero__portrait-wrap">
+            <img
+              id="heroPortrait"
+              class="hero__portrait"
+              src="assets/portrait.svg"
+              alt="Monochrome studio portrait of Aarav Patel"
+            />
+            <button id="openAbilityBtn" class="ability-trigger" aria-haspopup="dialog">
+              My ability card
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bar">
+        <div class="shell hero__bar-in">
+          <span id="barAvail">OPEN FOR AI INTERNSHIPS</span>
+          <span id="barMode">GANDHINAGAR · REMOTE-FIRST</span>
+          <button class="hero__scroll" data-nav="works">SCROLL TO EXPLORE ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DOORS SHOWCASE SECTION -->
+    <section id="works" class="doors" aria-label="My work, one door per skill">
+      <div class="shell">
+        <h2 class="doors__heading">Magic happens behind the doors</h2>
+      </div>
+
+      <div class="doors__stage">
+        <div class="shell">
+          <div id="doorsGrid" class="doors__grid"></div>
+        </div>
+        <div id="doorSummary" class="door-summary" aria-live="polite"></div>
+        <div class="doors__wall-base" aria-hidden="true"></div>
+        <div class="doors__floor" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3. MY STORY TIMELINE SECTION -->
+    <section id="about" class="story" data-glow="peach" aria-label="My story">
+      <div class="story__glow" aria-hidden="true"></div>
+      <div class="shell story__grid">
+        <div class="story__left">
+          <div class="story__sticky">
+            <div class="eyebrow-dot">My story</div>
+            <h2 class="story__h2">Let's go back in time.</h2>
+            <div id="storyYear" class="story__year">2026</div>
+            <div id="storyRange" class="story__range">NOV 2026 — PRESENT</div>
+            <div class="story__progress-row">
+              <span aria-hidden="true">◷</span>
+              <span id="storyStep" class="story__step">01 / 05</span>
+              <div class="story__bar"><i id="storyBarFill"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="timeline" class="timeline">
+          <div id="timelineFill" class="timeline__fill" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ DARK CHARCOAL FOOTER ============ -->
+  <div class="sfw">
+    <footer id="contact-footer" class="sf" role="contentinfo">
+      <div class="shell">
+        <div class="sf__avail">AVAILABLE FOR NEW WORK &amp; INTERNSHIPS</div>
+        <h2 class="sf__h2">
+          Need something built? <span>Let's make it happen.</span>
+        </h2>
+        <p class="sf__lead">
+          I build AI &amp; ML pipelines, real-time computer vision systems, and full-stack web apps.
+          Tell me what you're working on and I'll get back to you within a day.
+        </p>
+
+        <div class="ctas">
+          <button class="pill pill--light" data-open-contact>
+            <span>Hire me</span>
+            <span class="pill__badge" aria-hidden="true">→</span>
+          </button>
+          <button class="pill pill--outline-dark" data-nav="works">See my work</button>
+        </div>
+
+        <div class="sf__cols">
+          <div>
+            <h3 class="sf__col-title">WORK</h3>
+            <div class="sf__work-grid">
+              <button class="sf__link" data-room="ai-ml">AI &amp; ML</button>
+              <button class="sf__link" data-room="computer-vision">Computer Vision</button>
+              <button class="sf__link" data-room="full-stack">Full-Stack Web</button>
+              <button class="sf__link" data-room="hackathons-iot">Hackathons &amp; IoT</button>
+              <a class="sf__link" href="https://github.com/aaravpatel34" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="sf__link" href="https://leetcode.com/u/patel_aarav_m/" target="_blank" rel="noopener">LeetCode ↗</a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sf__col-title">NAVIGATE</h3>
+            <div class="sf__list">
+              <button class="sf__link" data-nav="home">Home</button>
+              <button class="sf__link" data-nav="about">My story</button>
+              <button class="sf__link" data-open-contact>Contact</button>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sf__col-title">STATUS</h3>
+            <div class="sf__list">
+              <span>Available for AI internships</span>
+              <span>Gandhinagar · Remote-first</span>
+              <span>Local time <strong id="footerTime">--:--</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sf__bottom">
+          <span>© 2026 Aarav Patel. Designed and built by Aarav.</span>
+          <a href="mailto:aaravpatel3420@gmail.com">aaravpatel3420@gmail.com</a>
+          <button data-nav="home">Back to top ↑</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Custom Cursor for Doors -->
+  <div id="doorCursor" class="door-cursor" aria-hidden="true">Click to enter</div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="topFab" class="top-fab" aria-label="Back to top">↑</button>
+
+  <!-- ============ SKILL ROOM OVERLAY ============ -->
+  <div id="roomOverlay" class="room-overlay" role="dialog" aria-modal="true" aria-labelledby="roomTitle">
+    <div class="room-topbar">
+      <div class="shell">
+        <button id="backToDoors" class="back-doors-pill">← Back to the doors</button>
+      </div>
+    </div>
+    <div class="shell room-hero">
+      <h1 id="roomTitle" class="room-hero__title"></h1>
+      <p id="roomIntro" class="room-hero__intro"></p>
+    </div>
+    <div id="roomCards" class="shell room-cards"></div>
+  </div>
+
+  <!-- ============ 3D HOLOGRAPHIC ABILITY CARD MODAL ============ -->
+  <div id="abilityModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Aarav's ability card">
+    <div class="ac-stage">
+      <canvas id="acEmbers" class="ac-embers"></canvas>
+      <div class="ac-header">
+        <div>
+          <div class="ac-header__kicker">AARAV PATEL</div>
+          <div class="ac-header__sub">Ability card</div>
+        </div>
+        <button id="closeAbilityBtn" class="ac-close">× Close</button>
+      </div>
+
+      <div class="ac-perspective">
+        <div id="acCard" class="ac-card" tabindex="0">
+          <!-- Front Face -->
+          <div class="ac-face">
+            <div class="ac-foil"></div>
+            <div class="ac-inner">
+              <div class="ac-plate">Aarav Patel</div>
+              <div class="ac-art">
+                <img src="assets/portrait.svg" alt="Aarav Patel ability card portrait" />
+              </div>
+              <div id="acStats" class="ac-stats"></div>
+            </div>
+          </div>
+          <!-- Back Face -->
+          <div class="ac-face ac-face--back">
+            <div class="ac-foil"></div>
+            <div class="ac-inner">
+              <div class="ac-back-body">
+                <div class="ac-monogram">AP</div>
+                <div style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;">Aarav Patel</div>
+                <p style="font-size:0.82rem;opacity:0.85;line-height:1.5;">
+                  B.Tech CSE (AI &amp; ML) · UIT Karnavati University<br />
+                  1st Place 36-Hr Hackathon (2026)<br />
+                  SIH Top 100 · ISRO Hackathon
+                </p>
+                <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;opacity:0.75;">
+                  GITHUB.COM/AARAVPATEL34
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ac-hint">HOVER TO TILT · DRAG TO ROTATE · DOUBLE-CLICK OR PRESS F TO FLIP</div>
+    </div>
+  </div>
+
+  <!-- ============ 5-STEP CONTACT WIZARD MODAL ============ -->
+  <div id="contactModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Contact Aarav">
+    <div class="wizard-card">
+      <div class="wizard__top">
+        <span id="wizStepTxt" class="wizard__step-txt">1 OF 4</span>
+        <button id="closeContactBtn" class="mobile-menu__close">× CLOSE</button>
+      </div>
+      <div class="wizard__progress"><i id="wizBar" style="width:25%"></i></div>
+      <div id="wizBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ INTERACTIVE PROJECT LIVE DEMO MODAL ============ -->
+  <div id="demoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+    <div class="demo-card">
+      <div class="demo-card__top">
+        <div>
+          <div class="demo-card__badge">● LIVE INTERACTIVE DEMO</div>
+          <h2 id="demoTitle" class="demo-card__title"></h2>
+          <div id="demoSub" class="demo-card__sub"></div>
+        </div>
+        <button id="closeDemoBtn" class="mobile-menu__close">× CLOSE</button>
+      </div>
+      <div id="demoBody" class="demo-card__body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js"></script>
+  <script src="data.js"></script>
+  <script src="ability-card.js"></script>
+  <script src="demos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
