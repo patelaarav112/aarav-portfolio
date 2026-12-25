@@ -821,16 +821,12 @@ a {
   max-height: 32rem;
   object-fit: contain;
   object-position: bottom center;
-  filter: grayscale(1) contrast(1.08);
-  mix-blend-mode: multiply;
+  filter: contrast(1.06) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.14));
   user-select: none;
   pointer-events: none;
-  mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
 }
 html[data-mode="dark"] .hero__portrait {
-  mix-blend-mode: normal;
-  border-radius: 1.5rem 1.5rem 0 0;
-  filter: grayscale(1) contrast(1.1) brightness(0.92);
+  filter: contrast(1.08) brightness(0.95) drop-shadow(0 16px 28px rgba(0, 0, 0, 0.45));
 }
 
 .ability-trigger {
